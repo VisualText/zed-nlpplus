@@ -12,24 +12,24 @@ languages = ["NLP++"]
 
 [grammars.nlpplus]
 repository = "https://github.com/VisualText/tree-sitter-nlpplus"
-rev = "36cede9602f948c4d061285e8a0b1f91120e3aa4"
+rev = "b31efc9179945076b6e764640818ddad0927cc2b"
 
 [grammars.nlpplus_dict]
 repository = "https://github.com/VisualText/tree-sitter-nlpplus"
-rev = "36cede9602f948c4d061285e8a0b1f91120e3aa4"
+rev = "b31efc9179945076b6e764640818ddad0927cc2b"
 path = "dict"
 
 [grammars.nlpplus_kbb]
 repository = "https://github.com/VisualText/tree-sitter-nlpplus"
-rev = "36cede9602f948c4d061285e8a0b1f91120e3aa4"
+rev = "b31efc9179945076b6e764640818ddad0927cc2b"
 path = "kbb"
 
 [grammars.nlpplus_seq]
 repository = "https://github.com/VisualText/tree-sitter-nlpplus"
-rev = "36cede9602f948c4d061285e8a0b1f91120e3aa4"
+rev = "b31efc9179945076b6e764640818ddad0927cc2b"
 path = "seq"
 
 [grammars.nlpplus_tree]
 repository = "https://github.com/VisualText/tree-sitter-nlpplus"
-rev = "36cede9602f948c4d061285e8a0b1f91120e3aa4"
+rev = "b31efc9179945076b6e764640818ddad0927cc2b"
 path = "tree"
